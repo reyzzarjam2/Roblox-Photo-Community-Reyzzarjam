@@ -1,0 +1,81 @@
+{
+  "owner": {
+    "label": "Owner",
+    "tagline": "The creator and final authority of this gallery and its community.",
+    "description": "This crown marks the owner of the gallery and its community. It is set by hand in the site data, so no one else can claim it.",
+    "details": [
+      "Built this website and maintains its code, design, and data",
+      "Chooses which games, sessions, and players appear in each photo group",
+      "Assigns and removes the Admin badge by hand",
+      "Handles reports, appeals, and disputes about rankings or badges",
+      "Runs the Discord server and its channels",
+      "Decides which photos get featured and which are removed",
+      "Has the final say on badges, roles, and community rules"
+    ],
+    "limits": [
+      "Cannot be requested or claimed by anyone else",
+      "Is set by hand in people and never calculated",
+      "There is only one owner"
+    ]
+  },
+  "admin": {
+    "label": "Admin",
+    "tagline": "A trusted helper appointed by the owner to keep things running.",
+    "description": "This shield marks an admin: a trusted helper who keeps the gallery and the Discord community running smoothly. It is assigned by hand by the owner in the site data, so it cannot be earned through activity or claimed by anyone.",
+    "details": [
+      "Helps moderate the Discord server and keeps conversations civil",
+      "Reviews photo submissions and checks the game, title, and player tags",
+      "Reports broken images, wrong names, and missing players to the owner",
+      "Welcomes new members and answers questions about how the gallery works",
+      "Acts on behalf of the owner when the owner is away"
+    ],
+    "limits": [
+      "Cannot change the site code or the site data directly",
+      "Cannot grant or remove badges, only the owner can",
+      "Never outranks the owner on any decision",
+      "Can be removed at any time by the owner"
+    ]
+  },
+    "top1": {
+    "label": "Top 1",
+    "description": "The trophy marks first place in at least one leaderboard category: Most Photos, Most Sessions, Most Games, or Most EXP. It is calculated automatically from the photos in this gallery.",
+    "details": [
+      "Shown while you hold first place in a category",
+      "Leading several categories adds a small number on the badge",
+      "Every category you lead is listed under Categories"
+    ],
+    "limits": [
+      "Not permanent: someone with more photos, sessions, games, or EXP takes it",
+      "Recalculated every time the gallery data changes",
+      "Does not come with any extra permission"
+    ]
+  },
+  "top2": {
+    "label": "Top 2",
+    "description": "The medal marks second place in at least one leaderboard category: Most Photos, Most Sessions, Most Games, or Most EXP. It is calculated automatically from the photos in this gallery.",
+    "details": [
+      "Shown while you hold second place in a category",
+      "Holding second place in several categories adds a small number on the badge",
+      "Every category you hold is listed under Categories"
+    ],
+    "limits": [
+      "Not permanent: it changes whenever the ranking changes",
+      "Recalculated every time the gallery data changes",
+      "Does not come with any extra permission"
+    ]
+  },
+  "top3": {
+    "label": "Top 3",
+    "description": "The medal marks third place in at least one leaderboard category: Most Photos, Most Sessions, Most Games, or Most EXP. It is calculated automatically from the photos in this gallery.",
+    "details": [
+      "Shown while you hold third place in a category",
+      "Holding third place in several categories adds a small number on the badge",
+      "Join more sessions and appear in more photos to climb higher"
+    ],
+    "limits": [
+      "Not permanent: it changes whenever the ranking changes",
+      "Recalculated every time the gallery data changes",
+      "Does not come with any extra permission"
+    ]
+  }
+}

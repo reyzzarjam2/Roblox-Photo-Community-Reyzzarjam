@@ -1,0 +1,19 @@
+{
+  "profile": { "name": "Reyzzarjam", "handle": "@reyzzarjam", "avatar": "https://bloxhub.wordpress.com/wp-content/uploads/2026/11/void-lord-by-reyzzarjam.png" },
+  "sections": [
+    {
+      "title": "Navigation",
+      "items": [
+        { "id": "home", "label": "Home", "path": "/", "icon": "home" },
+        { "id": "photos", "label": "Photos", "path": "/photos", "icon": "image" },
+        { "id": "leaderboard", "label": "Leaderboard", "path": "/leaderboard", "icon": "trophy" },
+        { "id": "request", "label": "Request Photo", "path": "/request", "icon": "upload" },
+        { "id": "about", "label": "About", "path": "/about", "icon": "info" },
+        { "id": "donation", "label": "Donation", "path": "/donation", "icon": "heart" }
+      ]
+    }
+  ],
+  "links": [
+    { "id": "community", "label": "Join Community", "href": "https://discord.gg/YbAbgQadty", "tag": "DC" }
+  ]
+}

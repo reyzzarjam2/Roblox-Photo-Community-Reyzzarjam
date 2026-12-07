@@ -1,0 +1,11 @@
+{
+  "title": "Join the Discord.",
+  "description": "Our Discord server is where the players behind these photos hang out. You can post your promotions there, and your photos can be featured on this website.",
+  "stepsIntro": "Want your photos on this website? Do this:",
+  "invite": "https://discord.gg/YbAbgQadty",
+  "steps": [
+    { "title": "Join the server", "text": "Open the invite link below and accept it." },
+    { "title": "Verify", "text": "Complete the quick verification. It only takes a moment." },
+    { "title": "Upload in #media", "text": "Post your photos in the #media channel and they can be featured on this website." }
+  ]
+}

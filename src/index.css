@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap");
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --canvas: #0a0a0a;
+  --elevated: #111111;
+  --hover: #171717;
+  --ink: #ededed;
+  --body: #a1a1a1;
+  --mute: #8f8f8f;
+  --hairline: #262626;
+  --hairline-strong: #333333;
+  --link: #52a8ff;
+  --primary: #ededed;
+  --on-primary: #0a0a0a;
+  --error: #ff4d4d;
+  --error-deep: #c50000;
+  --nav-bg: rgba(10, 10, 10, 0.8);
+  --drawer-bg: rgba(10, 10, 10, 0.94);
+  --modal-bg: rgba(17, 17, 17, 0.92);
+  --scrim-bg: rgba(0, 0, 0, 0.55);
+  --backdrop-a: rgba(0, 112, 243, 0.22);
+  --backdrop-b: rgba(82, 168, 255, 0.14);
+}
+
+[data-theme="onyx"] {
+  --canvas: #000000;
+  --elevated: #0a0a0a;
+  --hover: #111111;
+  --hairline: #1f1f1f;
+  --hairline-strong: #2e2e2e;
+}
+
+[data-theme="light"] {
+  --canvas: #eef2fa;
+  --elevated: #e2e8f5;
+  --hover: #d6def0;
+  --ink: #0a1226;
+  --body: #3d4a66;
+  --mute: #5b6885;
+  --hairline: #c3cce0;
+  --hairline-strong: #a9b6d3;
+  --link: #0070f3;
+  --primary: #0070f3;
+  --on-primary: #ffffff;
+  --error: #c50000;
+  --nav-bg: rgba(238, 242, 250, 0.8);
+  --drawer-bg: rgba(238, 242, 250, 0.94);
+  --modal-bg: rgba(226, 232, 245, 0.92);
+  --scrim-bg: rgba(10, 18, 38, 0.35);
+  --backdrop-a: rgba(0, 112, 243, 0.14);
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-elevated: var(--elevated);
+  --color-hover: var(--hover);
+  --color-ink: var(--ink);
+  --color-body: var(--body);
+  --color-mute: var(--mute);
+  --color-hairline: var(--hairline);
+  --color-hairline-strong: var(--hairline-strong);
+  --color-link: var(--link);
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-error: var(--error);
+  --color-error-deep: var(--error-deep);
+  --color-nav: var(--nav-bg);
+  --color-drawer: var(--drawer-bg);
+  --color-modal: var(--modal-bg);
+  --color-scrim: var(--scrim-bg);
+}
+
+@theme {
+  --font-sans: Geist, Arial, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+body {
+  min-height: 100svh;
+  color: var(--body);
+  background:
+    radial-gradient(60% 50% at 20% 10%, var(--backdrop-a), transparent),
+    radial-gradient(50% 40% at 85% 80%, var(--backdrop-b), transparent),
+    var(--canvas);
+  background-attachment: fixed;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--hairline-strong) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--hairline-strong);
+  border-radius: 8px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--mute);
+}

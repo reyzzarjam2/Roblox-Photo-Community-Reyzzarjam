@@ -1,0 +1,1 @@
+export const BUTTON = "inline-flex h-10 items-center rounded-md border px-[14px] text-[16px] font-medium";

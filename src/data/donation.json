@@ -1,0 +1,9 @@
+{
+  "title": "Support the gallery.",
+  "description": "Donations are optional and help cover hosting, the domain, and the time spent keeping this gallery running.",
+  "uses": ["Hosting and domain costs", "New features for the gallery", "Community events on Discord"],
+  "methods": [
+    { "id": "saweria", "label": "Saweria", "url": "https://saweria.co/reyzzarjam", "note": "Supports e-wallets and QRIS." },
+    { "id": "trakteer", "label": "Trakteer", "url": "", "note": "Supports e-wallets and bank transfer." }
+  ]
+}
